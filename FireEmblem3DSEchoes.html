@@ -1,0 +1,162 @@
+<!DOCTYPE HTML>
+<!--
+	Spectral by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Fire Emblem 3DS Echoes</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="icon" sizes="16x16" href="images/webicon.png" type="image/type d'icône">
+		<link rel="icon" sizes="32x32" href="images/webicon.png" type="image/type d'icône">
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<!-- Page Wrapper -->
+			<div id="page-wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1><a href="index.html">BADANA Tristan</a></h1>
+						<!-- <nav id="nav">
+							<ul>
+								<li class="special">
+									<a href="#menu" class="menuToggle"><span>Menu</span></a>
+									<div id="menu">
+										<ul>
+											<li><a href="index.html">Home</a></li>
+											<li><a href="generic.html">Generic</a></li>
+											<li><a href="elements.html">Elements</a></li>
+											<li><a href="#">Sign Up</a></li>
+											<li><a href="#">Log In</a></li>
+										</ul>
+									</div>
+								</li>
+							</ul>
+						</nav> -->
+					</header>
+
+				<!-- Main -->
+					<article id="main">
+						<header>
+							<h2>Fire Emblem 3DS Echoes - Fan game</h2>
+							<p>Personal project - UNITY - Computer - 2026 (7 months)</p>
+						</header>
+						<section class="wrapper style5">
+							<div class="inner">
+								<h3>Presentation of the project</h3>
+								<p class="justify"> <span class="image right" style="max-width: 23%;"><img src="images/ProjectImages/Ike.png" alt="" /></span>
+									Fire Emblem 3DS Echoes is a single player tactical roleplay game, where the player's team of characters must defeat ennemies on a grid-based maps. The player and enemy each take turns moving their characters across the map and having them perform combat-based actions. 
+									<br>This project is a fan game of the Fire Emblem franchise, I worked on during my free time.  
+									<br><br>
+									The development spanned seven months. My objective was to recreate the gameplay and modernize the aesthetic of the Fire Emblem games released on the Nintendo 3DS. <br>
+														
+								</p>
+								<hr>
+								
+
+								<h3>Features</h3>
+									<p class="justify">For this game, I programmed all gameplay and tooling features related to Tactical RPG. It includes a grid system with sequencing events and grid editor tool, a systematic battle system, an inventory and its item creation tool, and a simple dialogue system.</p> 
+									<div class="box alt">
+										<div class="row gtr-50 gtr-uniform">
+											<div class="col-4"><span class="image fit"><img src="images/ProjectImages/FE3DSScreen1.png" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/ProjectImages/FE3DSScreen2.png" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/ProjectImages/FE3DSScreen3.png" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/ProjectImages/FE3DSScreen4.png" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/ProjectImages/FE3DSScreen5.png" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/ProjectImages/FE3DSScreen6.png" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/ProjectImages/FE3DSScreen7.png" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/ProjectImages/FE3DSScreen8.png" alt="" /></span></div>
+										</div>
+									</div>
+
+									<h3>Graphic Design</h3>
+									<p class="justify">One of my main focus for this project was to conceptualize, prototype and implement, a User Interface inspired by the Fire Emblem 3DS games. The main challenge was to centralize all the information on one screen, whereas the portable console games used two. 
+									<br><br>
+									I drew inspiration from the Art Nouveau and Victorian styles. I modernized them and helped keep readability by taking elements from the minimalism art style.</p>
+									<div class="row gtr-50 gtr-uniform">
+											<div><span class="image fit"><img src="images/ProjectImages/FE3DSScreen9.png" alt="" /></span></div>
+										</div>
+								<hr>
+								<h3>UI/UX and Playtesting</h3>
+								<p class="justify">
+										This project is primarily aimed at Fire Emblem players. However, I used it as an opportunity to make a tutorial explaining the core mechanics present in the game, to help newcomers discover the series while also clarifying which mechanics are present, different, or missing compared to other Fire Emblem titles.
+										<br>
+										The tutorial is split into seperated stages, giving players time to experiment with movement and key mechanics, and providing instructions based on the player's actions through dialogue, pop-ups, and demonstration videos. It also contains clarifications on interface elements, such as the stats or the menu navigation.
+										<br><br>
+										Seven participants participated in the playtest I held. They had diverse experiences with Fire Emblem and tactical RPGs. The goal was to evaluate how effective the tutorial is at teaching the basic mechanics, how clear the interface is, and how the game's difficulty feels.
+										<br><br>
+										I asked UX consulting on the interface, the relevance of the tutorial, and the design of my playtests to Jessica Teso, UX Researcher & UX Designer.
+								</p>
+								
+								<h3>Grid Creation tool</h3>
+								<p class="justify"> <span class="image right" style="max-width: 40%;"><img src="images/ProjectImages/FESRGridEditor.png" alt="" /></span>
+								To iterate on game levels, for creating, prototyping, or balancing them quickly, I built a grid editor.
+								
+								The grid in the UI represents the level from a top-down view. It can be resized in a single click, and the tile type of each cell and to overall layout can be done with a painting tool.
+								<br>
+								Each tile can also be assigned components, allowing to add extra behaviors to them. The most usefull is the component spawning characters when the grid is instantiated, another one allowing to teleport a unit onto it, and another one allows to win the level by interacting with the tile. This creation tool draws inspiration from the fan-made modding tools for the Fire Emblem games on the Game Boy.
+								<br><br>	
+								On the technical side, the grid is stored in a Scriptable Object, and the editor is a custom drawer made with Unity UI Toolkit. The tool is completely independent of the runtime code it only modifies this Scriptable Object. The grid holds each tile in a array, and each tile stores its associated components along with their data (such as the stats of the units to spawn for exemple). The runtime code then reads this Scriptable Object to build the grid.
+								
+								<br><br>
+							Demo : <a href="https://youtu.be/2rYuMgnTgVU" target="_blank"> <u>https://youtu.be/2rYuMgnTgVU </u></a>
+							</p>
+
+								<h3>Menu Graph Flow Tool</h3>
+								<p class="justify">
+								In order to simplify menus and sub menus hierarchies in games, I created a tool to organise them, representing the hierachies in a graph. This tool handles backward navigation, parameters from menus to menus and how they appear on top of each others.
+								<br>
+								This graph is based on the user flow graphs used in UX design. Each menu, is visually represented by a node with pins. There a 2 types of pins. The flow pins, representing the navigation between the menus, or what menu can open what submenus.  The other pins are variables pins, that can be input to open a menu, or output of a menu to pass parameters in between them.
+								This node based representation allows to quickly iterate if change are needed in the hierarchy, and also help visualise the complexity of a group of menus.
+								<br><br>
+								The tool uses the Unity Graph Toolkit. The input and output parameters are passed with reflexion in runtime, which can have an impact on performances, this is why this tool is still in development and need some adjustings before being released on the asset store. Adding parameters to a menu is done with custom attributes to keep the code of the menu as readable as possible. 
+								<br><br>
+								Demo : <a href="https://youtu.be/lyOEWSut7oY" target="_blank"> <u>https://youtu.be/lyOEWSut7oY </u></a>
+								</p>
+
+								<hr>
+								<h3> Links </h3>
+									Itch.io page :  <a href="https://kodaen.itch.io/fire-emblem-3ds-echoes" target="_blank"><u>https://kodaen.itch.io/fire-emblem-3ds-echoes</u></a>
+									<br>
+									Full game : <a href="https://youtu.be/guPtxBTvTlY" target="_blank"> <u>https://youtu.be/guPtxBTvTlY </u></a>
+								</p>
+
+							</div>
+						</section>
+					</article>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<ul class="icons">
+							<li><a href="https://kodaen.itch.io" target="_blank" class="icon solid fa-gamepad"><span class="label"> Itch.io</span></a></li>
+							<li><a href="https://github.com/Kodaen" target="_blank" class="icon brands fa-github"><span class="label"> Github</span></a></li>
+							<li><a href="https://www.linkedin.com/in/tristan-badana/" target="_blank" class="icon brands fa-linkedin"><span class="label"> LinkedIn</span></a></li>
+						</ul>
+						<ul class="copyright">
+							<li>tristanbadana@gmail.com</li>
+						</ul>
+					</footer>
+					<!--
+						<ul class="copyright">
+							<li>&copy; Untitled</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						</ul>
+						</footer>
+					-->
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
