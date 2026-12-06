@@ -2817,7 +2817,7 @@ input, select, textarea {
 			flex-direction: row-reverse;
 		}
 
-		.spotlight:nth-child(1) {
+		.spotlight:nth-child(3) {
 			background-color: #71C67F;
 		}
 
@@ -2825,8 +2825,8 @@ input, select, textarea {
 			background-color: #eb7293;
 		}
 
-		.spotlight:nth-child(3) {
-			background-color: #8fb2e8;
+		.spotlight:nth-child(1) {
+			background-color: #489e7d;
 		}
 
 		.spotlight:nth-child(4) {
